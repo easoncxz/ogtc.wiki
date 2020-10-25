@@ -20,3 +20,7 @@ easoncxz-ogtc.netlify.com. 19	IN	A	54.206.19.82
 ```
 
 Netlify took care of using Let's Encrypt to set up an SSL certificate for me.
+
+Manage the deploy here:
+
+- <https://app.netlify.com/sites/easoncxz-ogtc/overview>
